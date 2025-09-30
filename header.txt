@@ -1,3 +1,5 @@
 some text for sonya
+Changes from <master>
+changes from <first>
 
-Changes from <master> - new chenges!!
+text from master: new changes!!!
